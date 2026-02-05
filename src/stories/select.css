@@ -1,0 +1,13 @@
+[data-highlighted="true"] {
+  background: #eef2ff;
+}
+
+[aria-selected="true"] {
+  font-weight: 600;
+}
+
+.select-trigger {
+  border: 1px solid #ccc;
+  padding: 6px;
+  min-width: 200px;
+}

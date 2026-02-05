@@ -27,3 +27,6 @@ dist/
 *.tgz
 .cache
 
+
+*storybook.log
+storybook-static

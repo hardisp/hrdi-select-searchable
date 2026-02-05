@@ -31,7 +31,9 @@
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "npm run build",
     "lint": "eslint .",
-    "lint:fix": "eslint . --fix"
+    "lint:fix": "eslint . --fix",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   },
   "devDependencies": {
     "@types/react-dom": "^19.2.3",
@@ -44,6 +46,9 @@
     "eslint-plugin-react-hooks": "^7.0.1",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.54.0"
+    "typescript-eslint": "^8.54.0",
+    "storybook": "^10.2.6",
+    "@storybook/react-vite": "^10.2.6",
+    "eslint-plugin-storybook": "^10.2.6"
   }
 }
