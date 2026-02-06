@@ -21,6 +21,7 @@ type SelectStoryArgs = {
   markMatchKeyword: boolean;
   searchPosition: "top" | "bottom";
   options: { value: string; label: string }[];
+  zIndex?: number;
 };
 
 export const Playground: StoryObj<SelectStoryArgs> = {
@@ -29,6 +30,7 @@ export const Playground: StoryObj<SelectStoryArgs> = {
     searchable: false,
     markMatchKeyword: false,
     searchPosition: "top",
+    zIndex: 1000,
     options: [
       { value: "1", label: "Apple" },
       { value: "2", label: "Banana" },
@@ -49,16 +51,13 @@ export const Playground: StoryObj<SelectStoryArgs> = {
         searchable={args.searchable}
         value={value}
         onChange={setValue}
+        zIndex={args.zIndex}
       >
         <SelectTrigger>
           <SelectValue />
         </SelectTrigger>
 
-        <SelectDropdown searchPosition={args.searchPosition}>
-          {/* {args.options.map((opt, i) => (
-            <SelectOption markOnSearch={args.markMatchKeyword} key={opt.value} option={opt} index={i} />
-          ))} */}
-        </SelectDropdown>
+        <SelectDropdown searchPosition={args.searchPosition} />
       </SelectRoot>
     );
   },
