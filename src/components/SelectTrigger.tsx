@@ -16,6 +16,7 @@ export function SelectTrigger({ children }: { children: React.ReactNode }) {
       }
       tabIndex={0}
       onClick={toggle}
+      className="hrdi-select-trigger"
     >
       {children}
     </div>

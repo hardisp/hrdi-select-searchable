@@ -1,6 +1,9 @@
 import { useOutsideClick } from "../hooks/useOutsideClick";
 import { useSelect } from "../hooks/useSelect";
-import { useSelectFloating, type FloatingPlacement } from "../hooks/useSelectFloating";
+import {
+  useSelectFloating,
+  type FloatingPlacement,
+} from "../hooks/useSelectFloating";
 
 import { SelectProvider } from "./SelectProvider";
 
@@ -29,7 +32,7 @@ export function SelectRoot({
       { current: floating.refs.floating.current },
     ],
     () => select.close(),
-    select.isOpen
+    select.isOpen,
   );
 
   return (
@@ -41,7 +44,6 @@ export function SelectRoot({
         floatingStyles: floating.floatingStyles,
       }}
     >
-      {" "}
       {children}
     </SelectProvider>
   );

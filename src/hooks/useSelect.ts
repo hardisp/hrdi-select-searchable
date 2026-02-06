@@ -59,6 +59,7 @@ export function useSelect({
     selected,
     options: filteredOptions,
     highlightedIndex,
+    searchable,
     
     // actions
     open: () => setIsOpen(true),
@@ -69,6 +70,7 @@ export function useSelect({
     remove,
     isSelected,
     setHighlightedIndex,
+    
 
   };
 }

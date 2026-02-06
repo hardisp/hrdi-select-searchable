@@ -2,7 +2,7 @@ import { useSelectContext } from "../hooks/useSelectContext";
 
 export function SelectValue({
   placeholder = "Select...",
-  closeIcon
+  closeIcon,
 }: {
   placeholder?: string;
   closeIcon?: React.ReactNode;
@@ -14,12 +14,12 @@ export function SelectValue({
   }
 
   return (
-    <>
-      {selected.map(opt => (
-        <span key={opt.value} className="hrdi-select-value-label">
-          {opt.label}
+    <div className="hrdi-select-value-container">
+      {selected.map((opt) => (
+        <span key={opt.value} className="hrdi-select-value-selected-item">
+          <span className="hrdi-select-value-label">{opt.label}</span>
           <button
-            onClick={e => {
+            onClick={(e) => {
               e.stopPropagation();
               remove(opt);
             }}
@@ -31,6 +31,6 @@ export function SelectValue({
           </button>
         </span>
       ))}
-    </>
+    </div>
   );
 }

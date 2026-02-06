@@ -22,9 +22,9 @@ export function SelectSearch({
   }, [isOpen]);
 
   return (
-    <div>
-      {searchIcon && <div>{searchIcon}</div>}
-      <div>
+    <div className="hrdi-search-container">
+      {searchIcon && <div className="hrdi-search-icon">{searchIcon}</div>}
+      <div className="hrdi-search-input-wrapper">
         <input
           ref={ref}
           role="textbox"
@@ -34,13 +34,13 @@ export function SelectSearch({
           placeholder="Search..."
         />
       </div>
-      {clear && (
+      {clear && search !== "" && (
         <button
           type="button"
           className="hrdi-search-btn-clear"
           onClick={() => setSearch("")}
         >
-          {clearIcon ?? <div className="hrdi-search-clear-icon">x</div>}
+          {clearIcon ?? <span className="hrdi-search-clear-icon">&times;</span>}
         </button>
       )}
     </div>
