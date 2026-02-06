@@ -1,6 +1,5 @@
 {
   "compilerOptions": {
-    "ignoreDeprecations": "6.0",
     "target": "ES2020",
     "lib": [
       "ESNext",
@@ -18,12 +17,13 @@
     "strict": true,
     "verbatimModuleSyntax": true,
     "isolatedModules": true,
+    "skipLibCheck": true,
     "types": [
       "react",
       "react-dom"
-    ],
+    ]
   },
-  "include": ["src", "stories", ".storybook"],
+  "include": ["src", "stories", ".storybook", ".storybook/**/*"],
   "exclude": [
     "node_modules",
     "dist",
